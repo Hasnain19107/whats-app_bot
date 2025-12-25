@@ -1,0 +1,7 @@
+Flask==3.0.0
+twilio
+google-generativeai
+gspread
+oauth2client
+Pillow
+requests
